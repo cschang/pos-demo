@@ -14,6 +14,6 @@
 - ![客戶](https://github.com/cschang/pos-demo/blob/main/asset/%E5%AE%A2%E6%88%B6.png?raw=true)
 
 # GIT開發記錄
-- ![顧敂](https://github.com/cschang/pos-demo/blob/main/asset/git%E4%BD%BF%E7%94%A8%E8%A8%98%E9%8C%84.png?raw=true)
+- ![開發記錄](https://github.com/cschang/pos-demo/blob/main/asset/git%E4%BD%BF%E7%94%A8%E8%A8%98%E9%8C%84.png?raw=true)
 
 
